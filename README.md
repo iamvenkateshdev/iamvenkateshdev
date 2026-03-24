@@ -1,26 +1,28 @@
-<h1 align="center">Hi 👋, I'm Muthu Venkatesh</h1>
+<h1 align="center">Hi 👋, I'm Venkatesh</h1>
 <h3 align="center">Java Backend Developer | Spring Boot | Real-time Systems</h3>
 
 &nbsp;
 
 <div align="center">
-
-<a href="https://www.linkedin.com/in/muthu-venkatesh-iyyappan-s-7a216b281/">
-<img src="https://img.shields.io/badge/Linkedin-%230A66C2.svg?style=for-the-badge&logo=Linkedin&logoColor=white">
-</a>
-
+  <a href="https://www.linkedin.com/in/muthu-venkatesh-iyyappan-s-7a216b281/">
+    <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/iamvenkateshdev">
+    <img src="https://img.shields.io/badge/GitHub-000000.svg?style=for-the-badge&logo=github&logoColor=white">
+  </a>
 </div>
 
 ---
 
 ## 🚀 About Me
 
-Hi 👋 I'm **Muthu Venkatesh**, a passionate **Backend Developer** with experience in building scalable systems using **Java & Spring Boot**.
+Hi 👋 I'm **Venkatesh**, a passionate **Backend Developer** with experience in building scalable systems using **Java** and **Spring Boot**.
 
 ⚓ Currently working on:
 - Learning Management Systems (LMS)
-- Maritime & Asset Management systems  
-- Real-time IoT data processing pipelines  
+- Maritime and Asset Management systems
+- Real-time IoT data processing pipelines
 
 💡 I enjoy building backend systems that are **scalable, efficient, and production-ready**.
 
@@ -28,57 +30,110 @@ Hi 👋 I'm **Muthu Venkatesh**, a passionate **Backend Developer** with experie
 
 ## 💼 Work Experience
 
-**Junior Software Engineer – Enoch Shipping Solutions**  
-📅 2024 – Present  
+**Software Engineer – Enoch Shipping Solutions**  
+📅 2024 – Present
 
-- Developed and maintained REST APIs using Java & Spring Boot  
+- Developed and maintained REST APIs using Java and Spring Boot  
 - Designed backend logic and optimized database queries  
 - Worked on LMS platforms with role-based access and progress tracking  
 - Built real-time data pipelines using Kafka and ksqlDB  
-- Integrated backend services with Flutter & React applications  
+- Integrated backend services with Flutter and React applications  
 
 ---
 
 ## 🚀 Key Projects
 
-### 🔹 LMS Platform (Learning System)
-- Built backend modules for course management, assessments, and tracking  
-- Implemented role-based access and scalable APIs  
+### 🔹 LMS Platform
+- Built backend modules for course management, assessments, and progress tracking  
+- Implemented role-based access and scalable REST APIs  
 
 ### 🔹 Maritime Asset Management System
-- Developed backend services for crew and compliance data  
-- Integrated APIs with mobile/web applications  
+- Developed backend services for crew, compliance, and operational data  
+- Integrated APIs with mobile and web applications  
 
 ### 🔹 Real-Time IoT Data Pipeline
-- Processed live device data using Kafka  
-- Used ksqlDB for stream processing  
-- Stored and served real-time data for dashboards  
+- Processed live device telemetry using Kafka  
+- Used ksqlDB for stream processing and transformation  
+- Stored and served processed data for dashboards and downstream services  
 
 ### 🔹 B2B Logistics Platform
 - Developed product, vendor, and order management APIs  
-- Implemented JWT-based authentication  
+- Implemented JWT-based authentication and authorization  
 
 ---
 
-## ⚙️ Tech Stack
+## ⚙️ My Favorite Tools and Technologies
 
-### 💻 Backend
-- Java, Spring Boot, Hibernate, JPA  
-
-### 🗄️ Databases
-- MySQL, PostgreSQL, MongoDB  
-
-### 🔄 Streaming & Integration
-- Kafka, ksqlDB, Apache Camel  
-
-### 🌐 APIs
-- REST APIs, JSON  
-
-### 🧰 Tools
-- Git, GitHub, Postman, IntelliJ, VS Code  
-
-### 📱 Frontend Exposure
-- React, Flutter  
+<table>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" />
+      <br>Java
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=spring" width="48" height="48" alt="Spring Boot" />
+      <br>Spring Boot
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=hibernate" width="48" height="48" alt="Hibernate" />
+      <br>Hibernate
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
+      <br>MySQL
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" />
+      <br>PostgreSQL
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" />
+      <br>MongoDB
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.simpleicons.org/apachekafka" width="48" height="48" alt="Kafka" />
+      <br>Kafka
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.simpleicons.org/apachecamel" width="48" height="48" alt="Apache Camel" />
+      <br>Apache Camel
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
+      <br>React
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" />
+      <br>Flutter
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" />
+      <br>HTML5
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3" />
+      <br>CSS3
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
+      <br>Git
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
+      <br>GitHub
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" />
+      <br>Postman
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" />
+      <br>VS Code
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -92,7 +147,5 @@ Hi 👋 I'm **Muthu Venkatesh**, a passionate **Backend Developer** with experie
 
 ## 📫 Connect with Me
 
-- LinkedIn: https://www.linkedin.com/in/muthu-venkatesh-iyyappan-s-7a216b281/  
-- Email: (add your email here)
-
----
+- LinkedIn: https://www.linkedin.com/in/iamvenkateshdev 
+- Email: iamvenkatesh.dev@gmail.com  
